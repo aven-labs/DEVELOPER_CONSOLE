@@ -19,7 +19,7 @@ import { staticConfig } from '@/config/static'
 
 export function Signup() {
   const navigate = useNavigate()
-  const { signup, loginWithX, loading, user } = useAuthStore()
+  const { signup, loginWithX, loading } = useAuthStore()
   const [error, setError] = useState<string | null>(null)
 
   const form = useForm<SignupFormData>({

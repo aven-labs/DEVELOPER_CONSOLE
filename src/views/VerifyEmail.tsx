@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react'
 import { useNavigate, useLocation } from 'react-router-dom'
 import { useAuthStore } from '@/store/auth.store'
 import { Button } from '@/components/ui/button'
-import { Mail, CheckCircle, ArrowRight } from 'lucide-react'
+import { Mail, CheckCircle } from 'lucide-react'
 import { staticConfig } from '@/config/static'
 
 export function VerifyEmail() {

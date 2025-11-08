@@ -5,13 +5,9 @@ import { Navbar } from '@/components/dashboard'
 import { Button } from '@/components/ui/button'
 import { useAgentStore } from '@/store/agent.store'
 import { 
-  ArrowLeft, 
   Edit, 
-  Globe, 
   Link as LinkIcon, 
-  FileText, 
   Download,
-  Bot,
   ExternalLink
 } from 'lucide-react'
 import type { AgentWithBuilds } from '@/types'

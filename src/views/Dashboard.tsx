@@ -6,7 +6,7 @@ import { useAgentStore } from '@/store/agent.store'
 
 export function Dashboard() {
   const navigate = useNavigate()
-  const { agents, loading, fetchAgents, error } = useAgentStore()
+  const { agents, fetchAgents, error } = useAgentStore()
 
   useEffect(() => {
     fetchAgents().catch((err) => {

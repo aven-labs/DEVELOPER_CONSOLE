@@ -1,4 +1,3 @@
-import { supabase } from '@/lib/supabase'
 import type { DashboardData } from '@/types'
 
 export class DashboardService {
